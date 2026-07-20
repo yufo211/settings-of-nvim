@@ -1,3 +1,5 @@
+Migrated to [yufo211/dotfiles](https://github.com/yufo211/dotfiles).
+
 # nvim
 
 setting of Neovim
